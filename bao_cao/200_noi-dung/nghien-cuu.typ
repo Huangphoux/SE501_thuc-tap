@@ -9,3 +9,6 @@
 
 === Tuần 4
 #include "nghien-cuu/tuan-04.typ"
+
+=== Tuần 5
+#include "nghien-cuu/tuan-05.typ"
