@@ -12,3 +12,15 @@
 
 === Tuần 5
 #include "nghien-cuu/tuan-05.typ"
+
+=== Tuần 6
+#include "nghien-cuu/tuan-06.typ"
+
+=== Tuần 7
+#include "nghien-cuu/tuan-07.typ"
+
+=== Tuần 8
+#include "nghien-cuu/tuan-08.typ"
+
+=== Tuần 9
+#include "nghien-cuu/tuan-09.typ"
