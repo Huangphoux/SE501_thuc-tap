@@ -24,3 +24,6 @@
 
 === Tuần 9
 #include "nghien-cuu/tuan-09.typ"
+
+=== Tuần 10
+#include "nghien-cuu/tuan-10.typ"
