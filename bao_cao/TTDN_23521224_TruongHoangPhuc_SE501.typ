@@ -105,8 +105,8 @@
 = GIỚI THIỆU CÔNG TY THỰC TẬP
 == Giới thiệu TMA Solutions
 #include "100_gioi-thieu/gioi-thieu.typ"
-== Sản phẩm công ti
-#include "100_gioi-thieu/san-pham.typ"
+// == Sản phẩm công ti
+// #include "100_gioi-thieu/san-pham.typ"
 == Lịch làm việc khi thực tập tại công ti
 #include "100_gioi-thieu/lich-lam-viec.typ"
 

@@ -1,0 +1,1 @@
+- Được làm việc với team trẻ trung, năng động.

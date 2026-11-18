@@ -16,7 +16,7 @@
 
     #text(size: 20pt, weight: "bold")[
       BÁO CÁO THỰC TẬP DOANH NGHIỆP\
-      PYTHON DEVELOPER INTERN
+      BACK END DEVELOPER INTERN
     ]
 
     #v(1fr)
