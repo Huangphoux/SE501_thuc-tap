@@ -17,79 +17,103 @@
 // - Tập trung vào các nội dung trọng tâm
 // - Dự định tương lai
 
-#divider()
-
 = Thông tin thực tập
 
-- Tên công ti: TMA Solutions
+- Tên công ti: Công ty TNHH Giải Pháp Phần Mềm Tường Minh
 #let start_date = datetime(year: 2026, month: 9, day: 7)
 #let end_date = datetime(year: 2026, month: 12, day: 11)
 - Thời gian thực tập: #start_date.display("[day]/[month]")–#end_date.display("[day]/[month]")
-- Lịch làm việc trong tuần: Part-time
-  - 2 buổi: Thứ 2, 4, 6
+- Lịch làm việc trong tuần: Bán thời gian
+  - Hai buổi: Thứ 2, 4, 6
   - Chỉ buổi chiều: Thứ 3, 5
 - Vị trí thực tập: Back End Developer
 
-= Nội dung thực tập
+= Đào tạo kĩ năng
 - Công ty tổ chức các buổi đào tạo kĩ năng trực tuyến qua Teams:
   - Thời gian đào tạo: 9 giờ sáng thứ Năm.
   - Kiến thức đào tạo:
-    - Hiểu thức về bảo mật thông tin
+    - Hiểu biết về bảo mật thông tin
     - Kĩ năng giao tiếp
     - Quy tắc viết mail
     - Chuẩn mực làm việc và cách làm việc nhóm
     - Qui trình phát triển phần mềm tại TMA
-- Được tham gia vào dự án thực tế.
-  - Thông tin sơ bộ về dự án (quy mô, mục tiêu dự án, ...)
-  - Vai trò và những đóng góp trong dự án.
 
+= Dự án thực tế
+// - Thông tin sơ bộ về dự án (quy mô, mục tiêu dự án, ...)
+// - Vai trò và những đóng góp trong dự án.
+- Đề tài dự án: Dịch thuật ngôn ngữ kí hiệu bằng thuật toán máy học
+- Qui mô:
+  - Naota Talk: trang web nhắn tin và gọi video kèm các tính năng dịch ngôn ngữ kí hiệu (Sign-to-Speech, Speech-to-Sign)
+  - Naota Edu: trang web học ngôn ngữ kí hiệu
+  - Naota Learn: ứng dụng di động học ngôn ngữ kí hiệu
+  - Trang admin quản lí Naota Edu và Naota Learn
+- Vai trò: viết API bằng GraphQL cho Naota Learn và trang admin
+#pagebreak()
+- Các đóng góp:
+  - Naota Edu: thay nội dung tạm bợ bằng nội dung tin tức thật
+  - Naota Learn:
+    - Truy vấn dữ liệu từ vựng
+    - API CRUD dữ liệu thông tin cá nhân của người dùng
+  - Trang admin của Naota Learn:
+    - Khoá/mở khoá tài khoản người dùng
+    - Thêm học sinh vào lớp, xoá học sinh khỏi lớp
+    - Lấy danh sách học sinh dựa trên ID của lớp
+    - Xoá vai trò nếu không có tài khoản sử dụng vai trò đóng
+    - Lấy danh sách từ vựng
+    - Lấy thông tin cụ thể của từ vựng dựa trên ID
+    - Lấy danh sách bài tập và bài kiểm tra
 
 = Kết quả thực tập
 - Không thể tham gia các buổi đào tạo kĩ năng, do trùng với lịch học trên trường.
-
-- Về dự án thực tế:
-  - Kết quả hiện tại của dự án: vẫn đang thực hiện
-  - Đánh giá từ cấp trên và đồng nghiệp:
-    - Cấp trên: ???
-    - Đồng nghiệp: ???
-  - Những kiến thức mới đã học được: GraphQL, SQLAlchemy, Clean Architecture
-  - Thuận lợi: không cần setup CSDL ở localhost, sử dụng chung 1 CSDL của cả team
-
-  - Khó khăn:
-    - Không thể làm API song song với Front End
-    - Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End
-    - Coding Style của Back End không được thống nhất
+- Dự án thực tế: vẫn còn đang thực hiện
+- Đánh giá từ cấp trên và đồng nghiệp:
+  - Cấp trên: TBD
+  - Đồng nghiệp: TBD
+- Những kiến thức mới đã học được: GraphQL, SQLAlchemy, Clean Architecture
+- Thuận lợi: không cần setup CSDL ở localhost, sử dụng chung 1 CSDL của cả team
+#pagebreak()
+- Khó khăn:
+  - Không thể làm API song song với Front End
+  - Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End
+  - Coding Style của Back End chưa được thống nhất
 
 #pagebreak()
 
-- Đối chiếu theo chuẩn đầu ra theo đề cương môn học
-  + Nắm bắt được xu hướng, nhu cầu xã hội và tính đặc thù của doanh nghiệp
-  + Hiểu và giải thích được các khái niệm cơ bản, thuật ngữ và sơ đồ hệ thống trong dự án
-  + Nắm được quy trình, phương pháp và công nghệ phát triển sản phẩm phần mềm tại doanh nghiệp
-  + Có khả năng tìm hiểu vấn đề, mô hình hóa vấn đề và tham gia giải quyết vấn đề
-  + Phát triển kỹ năng tư duy, kỹ năng làm việc nhóm và kỹ năng trình bày
-  + Đọc, hiểu các tài liệu và giao tiếp bằng tiếng Anh
++ Nắm bắt được xu hướng, nhu cầu xã hội và tính đặc thù của doanh nghiệp
+  - Xu hướng xã hội: áp dụng kĩ thuật máy học vào thực tiễn
+  - Nhu cầu xã hội: dịch ngôn ngữ kí hiệu
+
++ Hiểu và giải thích được các khái niệm cơ bản, thuật ngữ và sơ đồ hệ thống trong dự án
++ Nắm được quy trình, phương pháp và công nghệ phát triển sản phẩm phần mềm tại doanh nghiệp
+  - Qui trình Scrum: mỗi Sprint 2 tuần.
+  - Công nghệ hỗ trợ: Bảng tính, GitLab Issue Board.
+
++ Có khả năng tìm hiểu vấn đề, mô hình hóa vấn đề và tham gia giải quyết vấn đề
+  - Điều tra và phân loại được 3 trong 4 ticket là lỗi FE
++ Phát triển kỹ năng tư duy, kỹ năng làm việc nhóm và kỹ năng trình bày
+  - Tư duy: định vị được vị trí trong codebase để sửa được lỗi.
+  - Làm việc nhóm: trả lời các câu hỏi của bên kiểm thử QA về các edge case.
+  - Trình bày: quay video demo chi tiết về API.
+
++ Đọc, hiểu các tài liệu và giao tiếp bằng tiếng Anh
+  - Đọc hiểu: tự tìm đọc tài liệu liên quan về GraphQL, tham khảo các câu trả lời trên StackOverflow về vấn đề sử dụng SQLAlchemy.
+  - Giao tiếp: email, thông tin ticket, và các merge request đều phải viết bằng tiếng Anh.
 
 = Kinh nghiệm thu được
-- Những trải nghiệm, kinh nghiệm có được trong khoảng thời gian thực tập:
-  - Góc nhìn thực tế về ngành CNPM
-    - Việc phải phục tùng theo React làm phải chia theo 2 mảng Front End và Back End, dẫn đến việc phải điều hướng cả 2 bên để làm việc suông sẻ.
-    - Lập trình bằng LLM, viết test bằng LLM, review bằng LLM: nhiệm vụ của con người là gì?
-    - Chạy theo sự phức tạp để tỏ ra bản thân có việc để làm.
+- Những trải nghiệm, kinh nghiệm có được trong khoảng thời gian thực tập, góc nhìn thực tế về ngành CNPM
+  - Kiến trúc Single-Page Application
+  - Lạm dụng LLM
+  - Cần đơn giản hoá qui trình làm việc
   - Kỹ năng mềm:
     - Kĩ năng làm việc nhóm
     - Quản lí ticket
     - Giao tiếp với cấp trên
-  - Quy trình thực hiện dự án phần mềm.
-
 
 = Định hướng tương lai
-- Có tiếp tục làm việc trong ngành CNPM?
-  - Có.
-  - Business Analyst, IT Comtor, Kĩ sư cầu nối
-- Tiếp tục làm nhân viên chính thức tại công ty thực tập, hay đã chuyển qua một công ty khác và lý do?
-  - Sẽ tìm công ti khác.
-  - Lí do: hành trình đi và về quá xa (1 tiếng)
+- Sẽ tiếp tục làm việc trong ngành CNPM.
+  - Các hướng khác: Business Analyst, IT Comtor, Kĩ sư cầu nối
+
+- Sẽ tìm công ti khác, vì hành trình đi và về quá xa (1 tiếng)
 
 #pagebreak()
 
