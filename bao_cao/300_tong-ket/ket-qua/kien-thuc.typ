@@ -1,0 +1,3 @@
+- Học được cách sử dụng GraphQL
+- Học được cách vận dụng kiến trúc Clean Architecture
+- Học được cách định nghĩa model ORM của SQLAlchemy để sử dụng CSDL MySQL

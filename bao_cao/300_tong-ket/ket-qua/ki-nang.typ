@@ -1,0 +1,5 @@
+- Kĩ năng viết email
+- Kĩ năng quản lí thời gian
+- Kĩ năng quản lí tiến độ ticket
+- Kĩ năng ước lượng thời gian làm việc
+- Kĩ năng giao tiếp giữa đồng nghiệp

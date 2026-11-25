@@ -1,0 +1,3 @@
+- Cân nhắc theo các lĩnh vực cận IT khác: Business Analyst, IT Comtor, Bridge Software Engineer.
+- Học thêm ngôn ngữ Go để trao dồi kiến thức chuyên môn và mở mang thêm cơ hội việc làm.
+- Cân nhắc về việc học các công nghệ legacy để có cơ hội làm việc cho chính phủ: React, Java, C\#.

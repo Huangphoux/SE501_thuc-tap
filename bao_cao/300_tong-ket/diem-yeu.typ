@@ -1,0 +1,1 @@
+- Qui trình quản lí còn rườm rà, dễ thay đổi qua từng sprint

@@ -1,1 +1,2 @@
 - Được làm việc với team trẻ trung, năng động.
+- CSDL dùng chung cả team, không cần setup ở local.

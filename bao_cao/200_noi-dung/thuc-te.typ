@@ -1,5 +1,15 @@
 #set heading(offset: 2)
 
+// - Trọng tâm: làm rõ project thực hiện
+// + Giới thiệu dự án, kế hoạch, triển khai thực hiện và kết quả
+// + Vai trò, đóng góp, những gì học hỏi được
+// + Hình ảnh/ demo
+
+// Báo cáo: cố gắng thể hiện kết quả (hình ảnh, sơ đồ,..) theo cách
+// bản thân hiểu/ nhớ và làm rõ đóng góp cụ thể của cá nhân trong
+// dự án
+
+
 Dự án của team xoay quanh việc xây dựng các hệ thống dịch thuật và học tập ngôn ngữ kí hiệu. Hiện tại dự án đang hỗ trợ ngôn ngữ kí hiệu của công động người kiếm thính Úc và Việt. Dự án bao gồm 3 hệ thống nhỏ sau, với tên gọi đã được thay thế để không vi phạm bảo mật của team:
 - Naota Talk, trang web gọi và dịch thuật ngôn ngữ kí hiệu thời gian thực:
   - Hệ thống dịch ngôn ngữ kí hiệu của người khiếm thính sang văn bản, sau đó dùng giọng nói nhân tạo để đọc văn bản đó cho đối phương.

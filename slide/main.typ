@@ -10,9 +10,14 @@
   layout: "small",
   title-color: blue,
   toc: true,
-  theme: "normal",
+  theme: "full",
   count: "number",
 )
+
+// - Tập trung vào các nội dung trọng tâm
+// - Dự định tương lai
+
+#divider()
 
 = Thông tin thực tập
 
@@ -40,32 +45,30 @@
 
 
 = Kết quả thực tập
-- Về phần đào tạo kĩ năng:
-  - Có hoàn thành khóa đào tạo không: Không thể tham gia, do đụng với lịch học trên trường.
-  - Những kiến thức mới đã học được: ø
+- Không thể tham gia các buổi đào tạo kĩ năng, do trùng với lịch học trên trường.
 
 - Về dự án thực tế:
   - Kết quả hiện tại của dự án: vẫn đang thực hiện
   - Đánh giá từ cấp trên và đồng nghiệp:
     - Cấp trên: ???
     - Đồng nghiệp: ???
-  - Những kiến thức mới đã học được:
-    - GraphQL
-    - SQLAlchemy
-    // - MySQL
-    - Clean Architecture
-  - Có tiếp tục theo đuổi dự án hay không?
-    - Không?
-  - Thuận lợi:
-    - Sử dụng Python cùng uv với VS Code
-    - Không cần setup CSDL ở localhost, xài chung 1 CSDL của cả team
+  - Những kiến thức mới đã học được: GraphQL, SQLAlchemy, Clean Architecture
+  - Thuận lợi: không cần setup CSDL ở localhost, sử dụng chung 1 CSDL của cả team
+
   - Khó khăn:
-    - Không thể làm song song với Front End
-    - Phải luôn chỉnh sửa theo ý Front End
-    - Máy chủ nội bộ của team thỉnh thoảng sẽ bị sập, làm ảnh hưởng tiến độ làm việc của cả Front End và Back End
+    - Không thể làm API song song với Front End
+    - Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End
     - Coding Style của Back End không được thống nhất
-    - Sắp xếp thư mục theo Service, Repository phức tạp
-- Đối chiếu theo chuẩn đầu ra theo đề cương môn học (KN, Thái Độ, …)
+
+#pagebreak()
+
+- Đối chiếu theo chuẩn đầu ra theo đề cương môn học
+  + Nắm bắt được xu hướng, nhu cầu xã hội và tính đặc thù của doanh nghiệp
+  + Hiểu và giải thích được các khái niệm cơ bản, thuật ngữ và sơ đồ hệ thống trong dự án
+  + Nắm được quy trình, phương pháp và công nghệ phát triển sản phẩm phần mềm tại doanh nghiệp
+  + Có khả năng tìm hiểu vấn đề, mô hình hóa vấn đề và tham gia giải quyết vấn đề
+  + Phát triển kỹ năng tư duy, kỹ năng làm việc nhóm và kỹ năng trình bày
+  + Đọc, hiểu các tài liệu và giao tiếp bằng tiếng Anh
 
 = Kinh nghiệm thu được
 - Những trải nghiệm, kinh nghiệm có được trong khoảng thời gian thực tập:
@@ -83,7 +86,7 @@
 = Định hướng tương lai
 - Có tiếp tục làm việc trong ngành CNPM?
   - Có.
-  - BA, Comtor, Kĩ sư cầu nối
+  - Business Analyst, IT Comtor, Kĩ sư cầu nối
 - Tiếp tục làm nhân viên chính thức tại công ty thực tập, hay đã chuyển qua một công ty khác và lý do?
   - Sẽ tìm công ti khác.
   - Lí do: hành trình đi và về quá xa (1 tiếng)

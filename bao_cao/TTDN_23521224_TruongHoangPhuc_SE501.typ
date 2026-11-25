@@ -131,10 +131,10 @@
 #include "300_tong-ket/ket-qua/kien-thuc.typ"
 === Kĩ năng
 #include "300_tong-ket/ket-qua/ki-nang.typ"
-=== Khác
-#include "300_tong-ket/ket-qua/khac.typ"
+// === Khác
+// #include "300_tong-ket/ket-qua/khac.typ"
 === Định hướng tiếp theo sau khi thực tập
 #include "300_tong-ket/ket-qua/dinh-huong.typ"
 
-= TÀI LIỆU THAM KHẢO
-#bibliography(title: none, "bib.bib")
+// = TÀI LIỆU THAM KHẢO
+// #bibliography(title: none, "bib.bib")
