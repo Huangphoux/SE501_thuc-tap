@@ -19,7 +19,7 @@
 
 = Thông tin thực tập
 
-- Tên công ti: Công ty TNHH Giải Pháp Phần Mềm Tường Minh
+- Tên công ty: Công ty TNHH Giải Pháp Phần Mềm Tường Minh
 #let start_date = datetime(year: 2026, month: 9, day: 7)
 #let end_date = datetime(year: 2026, month: 12, day: 11)
 - Thời gian thực tập: #start_date.display("[day]/[month]")–#end_date.display("[day]/[month]")
@@ -113,7 +113,7 @@
 - Sẽ tiếp tục làm việc trong ngành CNPM.
   - Các hướng khác: Business Analyst, IT Comtor, Kĩ sư cầu nối
 
-- Sẽ tìm công ti khác, vì hành trình đi và về quá xa (1 tiếng)
+- Sẽ tìm công ty khác, vì hành trình đi và về quá xa (1 tiếng)
 
 #pagebreak()
 

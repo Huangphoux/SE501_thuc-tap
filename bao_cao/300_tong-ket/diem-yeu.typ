@@ -1,1 +1,4 @@
 - Qui trình quản lí còn rườm rà, dễ thay đổi qua từng sprint
+- Không thể làm API song song với Front End
+- Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End
+- Coding Style của Back End chưa được thống nhất

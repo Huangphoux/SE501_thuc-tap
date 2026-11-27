@@ -105,13 +105,13 @@
 = GIỚI THIỆU CÔNG TY THỰC TẬP
 == Giới thiệu TMA Solutions
 #include "100_gioi-thieu/gioi-thieu.typ"
-// == Sản phẩm công ti
+// == Sản phẩm công ty
 // #include "100_gioi-thieu/san-pham.typ"
-== Lịch làm việc khi thực tập tại công ti
+== Lịch làm việc khi thực tập tại công ty
 #include "100_gioi-thieu/lich-lam-viec.typ"
 
 = NỘI DUNG THỰC TẬP
-== Tìm hiểu công ti và các kĩ năng cơ bản trong công ti
+== Tìm hiểu công ty và các kĩ năng cơ bản trong công ty
 #include "200_noi-dung/tim-hieu.typ"
 == Nghiên cứu kĩ thuật
 #include "200_noi-dung/nghien-cuu.typ"

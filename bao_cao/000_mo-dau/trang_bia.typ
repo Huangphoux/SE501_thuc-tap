@@ -28,7 +28,7 @@
         columns: 2,
         align: (left, left),
         stroke: none,
-        [Công ti thực tập:], [Công ty TNHH Giải pháp Phần mềm Tường Minh],
+        [Công ty thực tập:], [Công ty TNHH Giải pháp Phần mềm Tường Minh],
         [Người phụ trách:], [Nguyễn Đông Triều],
         [Thực tập sinh:], [Trương Hoàng Phúc],
       )
