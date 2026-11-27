@@ -1,17 +1,18 @@
-#import "@preview/diatypst:0.8.0": *
+#import "@preview/diatypst:0.10.0": *
 
 #show: slides.with(
   title: "BÁO CÁO THỰC TẬP DOANH NGHIỆP",
-  subtitle: "TMA Solutions—Back End Developer",
-  date: datetime.today().display(),
-  authors: "23521224 Trương Hoàng Phúc",
-
+  subtitle: "TMA Solutions
+Back End Developer",
+  // date: datetime.today().display(),
+  authors: "Intern: Trương Hoàng Phúc",
   ratio: 4 / 3,
   layout: "small",
   title-color: blue,
   toc: true,
   theme: "full",
   count: "number",
+  institute: "Mentor: Nguyễn Đông Triều",
 )
 
 // - Tập trung vào các nội dung trọng tâm
@@ -41,20 +42,37 @@
 = Dự án thực tế
 // - Thông tin sơ bộ về dự án (quy mô, mục tiêu dự án, ...)
 // - Vai trò và những đóng góp trong dự án.
-- Đề tài dự án: Dịch thuật ngôn ngữ kí hiệu bằng thuật toán máy học
-- Qui mô:
-  - Naota Talk: trang web nhắn tin và gọi video kèm các tính năng dịch ngôn ngữ kí hiệu (Sign-to-Speech, Speech-to-Sign)
-  - Naota Edu: trang web học ngôn ngữ kí hiệu
-  - Naota Learn: ứng dụng di động học ngôn ngữ kí hiệu
-  - Trang admin quản lí Naota Edu và Naota Learn
-- Vai trò: viết API bằng GraphQL cho Naota Learn và trang admin
+
+
+#table(
+  columns: (auto, auto, auto),
+  align: horizon,
+  table.header([*Dự án*], [*Tóm tắt*], [*Nền tảng*]),
+  [SignTalk], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
+
+  [SignEdu], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
+
+  [SignLearn], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
+
+  [Web Admin], [Quản lí từ vựng, lớp học, bài học của SignEdu và SignLearn.], [Web],
+)
+
+- Vai trò: viết API bằng GraphQL cho SignLearn và trang admin
 #pagebreak()
-- Các đóng góp:
-  - Naota Edu: thay nội dung tạm bợ bằng nội dung tin tức thật
-  - Naota Learn:
+#table(
+  columns: (auto, 1fr),
+  align: horizon,
+  table.header([*Dự án*], [*Đóng góp*]),
+  [SignEdu], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
+
+  [SignLearn],
+  [
     - Truy vấn dữ liệu từ vựng
     - API CRUD dữ liệu thông tin cá nhân của người dùng
-  - Trang admin của Naota Learn:
+  ],
+
+  [Web Admin],
+  [
     - Khoá/mở khoá tài khoản người dùng
     - Thêm học sinh vào lớp, xoá học sinh khỏi lớp
     - Lấy danh sách học sinh dựa trên ID của lớp
@@ -62,16 +80,39 @@
     - Lấy danh sách từ vựng
     - Lấy thông tin cụ thể của từ vựng dựa trên ID
     - Lấy danh sách bài tập và bài kiểm tra
+  ],
+)
+- Kết quả: hoàn thành được 16 ticket, 8 ticket sửa API có sẵn, 8 ticket tạo API mới.
+#pagebreak()
+- Hình ảnh minh chứng:
+#figure(
+  image("/bao_cao/200_noi-dung/images/commit.png"),
+  caption: [
+    Lịch sử commit trong repository Back End của SignLearn.
+  ],
+)
+#figure(
+  image("/bao_cao/200_noi-dung/images/add.png"),
+  caption: [
+    Lịch sử thêm dòng code trong repository Back End của SignLearn.
+  ],
+)
+#figure(
+  image("/bao_cao/200_noi-dung/images/delete.png"),
+  caption: [
+    Lịch sử xoá dòng trong repository Back End của SignLearn.
+  ],
+)
+
 
 = Kết quả thực tập
 - Không thể tham gia các buổi đào tạo kĩ năng, do trùng với lịch học trên trường.
 - Dự án thực tế: vẫn còn đang thực hiện
-- Đánh giá từ cấp trên và đồng nghiệp:
-  - Cấp trên: TBD
-  - Đồng nghiệp: TBD
+// - Đánh giá từ cấp trên và đồng nghiệp:
+//   - Cấp trên: TBD
+//   - Đồng nghiệp: TBD
 - Những kiến thức mới đã học được: GraphQL, SQLAlchemy, Clean Architecture
 - Thuận lợi: không cần setup CSDL ở localhost, sử dụng chung 1 CSDL của cả team
-#pagebreak()
 - Khó khăn:
   - Không thể làm API song song với Front End
   - Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End

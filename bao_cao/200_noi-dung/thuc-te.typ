@@ -10,15 +10,25 @@
 // dự án
 
 
-Dự án của team xoay quanh việc xây dựng các hệ thống dịch thuật và học tập ngôn ngữ kí hiệu. Hiện tại dự án đang hỗ trợ ngôn ngữ kí hiệu của công động người kiếm thính Úc và Việt. Dự án bao gồm 3 hệ thống nhỏ sau, với tên gọi đã được thay thế để không vi phạm bảo mật của team:
-- Naota Talk, trang web nhắn tin và gọi video, cùng các tính năng dịch thuật ngôn ngữ kí hiệu thời gian thực.
-  - Hệ thống dịch ngôn ngữ kí hiệu của người khiếm thính sang văn bản, sau đó dùng giọng nói nhân tạo để đọc văn bản đó cho đối phương.
-  - Hệ thống hỗ trợ cả chiều ngược lại, chuyển đổi giọng nói sang văn bản, sau đó cho mô hình 3D múa các kí hiệu tương ứng với các từ trong văn bản đó. (Có tuân theo ngữ pháp của ngôn ngữ kí hiệu chưa?)
-- Naota Edu, trang web học tập ngôn ngữ kí hiệu.
-- Naota Learn, ứng dụng di động học tập ngôn ngữ kí hiệu.
-- Trang quản lí Naota Edu và Naota Learn.
+Dự án của team xoay quanh việc xây dựng các hệ thống dịch thuật và học tập ngôn ngữ kí hiệu. Hiện tại dự án đang hỗ trợ ngôn ngữ kí hiệu của công động người kiếm thính Úc và Việt. Dự án bao gồm 3 hệ thống nhỏ sau, với tên gọi đã được thay thế để không vi phạm bảo mật của team.
 
-= Naota Talk
+#figure(
+  caption: [Bảng các hệ thống trong dự án của team.],
+  table(
+    columns: (auto, auto, auto),
+    align: horizon,
+    table.header([*Dự án*], [*Tóm tắt*], [*Nền tảng*]),
+    [SignTalk], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
+
+    [SignEdu], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
+
+    [SignLearn], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
+
+    [Web Admin], [Quản lí từ vựng, lớp học, bài học của SignEdu và SignLearn.], [Web],
+  ),
+)
+
+= SignTalk
 - Model: SiFormer với bộ dữ liệu in-house custom-made
 - WebRTC: gọi video thời gian thực
 - Máy chủ stream: nằm giữa máy trạm và hệ thống xử lí ngôn ngữ kí hiệu.
@@ -34,22 +44,22 @@ Dự án của team xoay quanh việc xây dựng các hệ thống dịch thu�
 Cả Front End và Back End kèm cả tool lọc dữ liệu train model.
 
 #figure(
-  image("images/naota_talk.png"),
+  image("images/signtalk.png"),
   caption: [
-    Trang chủ của Naota Talk.
+    Trang chủ của SignTalk.
   ],
 )
 
-= Naota Edu
+= SignEdu
 - Front End: React, TypeScript, VIte
 - Back End: Python, Django, Django REST Framework, MySQL
 
 Chạy model ở Back End: nhận diện kí hiệu khi học
 
 #figure(
-  image("images/naota_edu.png"),
+  image("images/signedu.png"),
   caption: [
-    Trang chủ của Naota Edu.
+    Trang chủ của SignEdu.
   ],
 )
 
@@ -58,21 +68,21 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 - Back End: Python, FastAPI, SQLAlchemy, Alembic, MySQL, Pydantic, JWT
 
 #figure(
-  image("images/naota_edu_admin.png"),
+  image("images/signedu_admin.png"),
   caption: [
-    Trang quản lí của Naota Edu.
+    Trang quản lí của SignEdu.
   ],
 )
 
-= Naota Learn
+= SignLearn
 - Mobil: React Native, React 19, TypeScript, Feature-based Clean Architecture, Legend State
 - Front End: React 19, TypeScript, Ant Design, CSS-in-JS, Apollo Client, Redux, React Router, i18next, Vite
 - Back End: Python, FastAPI, Strawberry GraphQL, Pydantic, SQLAlchemy, Alembic, JWT
 
 #figure(
-  image("images/naota_learn.png"),
+  image("images/signlearn.png"),
   caption: [
-    Trang chủ của Naota Learn.
+    Trang chủ của SignLearn.
   ],
 )
 
@@ -81,48 +91,50 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 - Back End: Python, FastAPI, Strawberry GraphQL
 
 = Vai trò, đóng góp
-- Vai trò: viết API bằng GraphQL cho Naota Learn và trang admin.
+- Vai trò: viết API bằng GraphQL cho SignLearn và trang admin.
+#figure(
+  caption: [Bảng các đóng góp của bản thân trong các hệ thống.],
+  table(
+    columns: (auto, 1fr),
+    align: horizon,
+    table.header([*Hệ thống*], [*Đóng góp*]),
+    [SignEdu], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
 
-#table(
-  columns: (auto, 1fr),
-  align: horizon,
-  table.header([*Dự án*], [*Đóng góp*]),
-  [SignEdu], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
+    [SignLearn],
+    [
+      - Truy vấn dữ liệu từ vựng
+      - API CRUD dữ liệu thông tin cá nhân của người dùng
+    ],
 
-  [SignLearn],
-  [
-    - Truy vấn dữ liệu từ vựng
-    - API CRUD dữ liệu thông tin cá nhân của người dùng
-  ],
-
-  [Web Admin],
-  [
-    - Khoá/mở khoá tài khoản người dùng
-    - Thêm học sinh vào lớp, xoá học sinh khỏi lớp
-    - Lấy danh sách học sinh dựa trên ID của lớp
-    - Xoá vai trò nếu không có tài khoản sử dụng vai trò đóng
-    - Lấy danh sách từ vựng
-    - Lấy thông tin cụ thể của từ vựng dựa trên ID
-    - Lấy danh sách bài tập và bài kiểm tra
-  ],
+    [Web Admin],
+    [
+      - Khoá/mở khoá tài khoản người dùng
+      - Thêm học sinh vào lớp, xoá học sinh khỏi lớp
+      - Lấy danh sách học sinh dựa trên ID của lớp
+      - Xoá vai trò nếu không có tài khoản sử dụng vai trò đóng
+      - Lấy danh sách từ vựng
+      - Lấy thông tin cụ thể của từ vựng dựa trên ID
+      - Lấy danh sách bài tập và bài kiểm tra
+    ],
+  ),
 )
 - Kết quả: hoàn thành được 16 ticket, 8 ticket sửa API có sẵn, 8 ticket tạo API mới.
 - Hình ảnh minh chứng:
 #figure(
   image("images/commit.png"),
   caption: [
-    Lịch sử commit trong repository Back End của Naota Learn.
+    Lịch sử commit trong repository Back End của SignLearn.
   ],
 )
 #figure(
   image("images/add.png"),
   caption: [
-    Lịch sử thêm dòng code trong repository Back End của Naota Learn.
+    Lịch sử thêm dòng code trong repository Back End của SignLearn.
   ],
 )
 #figure(
   image("images/delete.png"),
   caption: [
-    Lịch sử xoá dòng trong repository Back End của Naota Learn.
+    Lịch sử xoá dòng trong repository Back End của SignLearn.
   ],
 )
