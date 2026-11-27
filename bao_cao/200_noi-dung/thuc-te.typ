@@ -16,7 +16,7 @@ Dự án của team xoay quanh việc xây dựng các hệ thống dịch thu�
   caption: [Bảng các hệ thống trong dự án của team.],
   table(
     columns: (auto, auto, auto),
-    align: horizon,
+    align: left,
     table.header([*Dự án*], [*Tóm tắt*], [*Nền tảng*]),
     [SignTalk], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
 
@@ -96,7 +96,7 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
   caption: [Bảng các đóng góp của bản thân trong các hệ thống.],
   table(
     columns: (auto, 1fr),
-    align: horizon,
+    align: left,
     table.header([*Hệ thống*], [*Đóng góp*]),
     [SignEdu], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
 
