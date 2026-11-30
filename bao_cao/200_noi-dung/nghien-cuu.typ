@@ -1,7 +1,7 @@
 #figure(
   caption: [Bảng quá trình thực tập qua 14 tuần.],
   table(
-    columns: (0.35fr, 1fr, 1fr),
+    columns: (0.3fr, 1fr, 1fr),
     align: left,
     table.header([*Tuần*], [*Nội dung*], [*Kết quả*]),
     [Tuần 1],

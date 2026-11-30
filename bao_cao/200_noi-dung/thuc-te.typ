@@ -18,15 +18,17 @@ Dự án của team xoay quanh việc xây dựng các hệ thống dịch thu�
     columns: (auto, auto, auto),
     align: left,
     table.header([*Tính năng*], [*Tóm tắt*], [*Nền tảng*]),
-    [Giao tiếp], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
+    [Giao tiếp], [Nhắn tin, gọi video, dịch ngôn ngữ kí hiệu.], [Web],
 
-    [Học tập], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
+    [Học tập], [Học ngôn ngữ kí hiệu.], [Web],
 
-    [Mobile App], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
+    [Mobile App], [Học ngôn ngữ kí hiệu.], [Mobile],
 
-    [Web Admin], [Quản lí từ vựng, lớp học, bài học của hệ thống học tập.], [Web],
+    [Web Admin], [Quản lí từ vựng, lớp học, bài học.], [Web],
   ),
 )
+
+#pagebreak()
 
 = Hệ thống giao tiếp
 - Model: SiFormer với bộ dữ liệu in-house custom-made
