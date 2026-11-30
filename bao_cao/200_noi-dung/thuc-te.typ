@@ -17,18 +17,18 @@ Dự án của team xoay quanh việc xây dựng các hệ thống dịch thu�
   table(
     columns: (auto, auto, auto),
     align: left,
-    table.header([*Dự án*], [*Tóm tắt*], [*Nền tảng*]),
-    [SignTalk], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
+    table.header([*Tính năng*], [*Tóm tắt*], [*Nền tảng*]),
+    [Giao tiếp], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
 
-    [SignEdu], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
+    [Học tập], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
 
-    [SignLearn], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
+    [Mobile App], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
 
-    [Web Admin], [Quản lí từ vựng, lớp học, bài học của SignEdu và SignLearn.], [Web],
+    [Web Admin], [Quản lí từ vựng, lớp học, bài học của hệ thống học tập.], [Web],
   ),
 )
 
-= SignTalk
+= Hệ thống giao tiếp
 - Model: SiFormer với bộ dữ liệu in-house custom-made
 - WebRTC: gọi video thời gian thực
 - Máy chủ stream: nằm giữa máy trạm và hệ thống xử lí ngôn ngữ kí hiệu.
@@ -46,11 +46,11 @@ Cả Front End và Back End kèm cả tool lọc dữ liệu train model.
 #figure(
   image("images/signtalk.png"),
   caption: [
-    Trang chủ của SignTalk.
+    Trang chủ của hệ thống giao tiếp.
   ],
 )
 
-= SignEdu
+= Hệ thống học tập
 - Front End: React, TypeScript, VIte
 - Back End: Python, Django, Django REST Framework, MySQL
 
@@ -59,7 +59,7 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 #figure(
   image("images/signedu.png"),
   caption: [
-    Trang chủ của SignEdu.
+    Trang chủ của hệ thống học tập.
   ],
 )
 
@@ -70,11 +70,11 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 #figure(
   image("images/signedu_admin.png"),
   caption: [
-    Trang quản lí của SignEdu.
+    Trang quản lí của hệ thống học tập.
   ],
 )
 
-= SignLearn
+= Ứng dụng học tập di động
 - Mobil: React Native, React 19, TypeScript, Feature-based Clean Architecture, Legend State
 - Front End: React 19, TypeScript, Ant Design, CSS-in-JS, Apollo Client, Redux, React Router, i18next, Vite
 - Back End: Python, FastAPI, Strawberry GraphQL, Pydantic, SQLAlchemy, Alembic, JWT
@@ -82,7 +82,7 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 #figure(
   image("images/signlearn.png"),
   caption: [
-    Trang chủ của SignLearn.
+    Trang chủ của Mobile App.
   ],
 )
 
@@ -91,16 +91,16 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 - Back End: Python, FastAPI, Strawberry GraphQL
 
 = Vai trò, đóng góp
-- Vai trò: viết API bằng GraphQL cho SignLearn và trang admin.
+- Vai trò: viết API bằng GraphQL cho Mobile App và trang admin.
 #figure(
   caption: [Bảng các đóng góp của bản thân trong các hệ thống.],
   table(
     columns: (auto, 1fr),
     align: left,
     table.header([*Hệ thống*], [*Đóng góp*]),
-    [SignEdu], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
+    [Học tập], [Chỉnh sửa dữ liệu tin tức tạm bợ trong cơ sở dữ liệu thành các bài viết tin tức.],
 
-    [SignLearn],
+    [Mobile App],
     [
       - Truy vấn dữ liệu từ vựng
       - API CRUD dữ liệu thông tin cá nhân của người dùng
@@ -123,18 +123,18 @@ Chạy model ở Back End: nhận diện kí hiệu khi học
 #figure(
   image("images/commit.png"),
   caption: [
-    Lịch sử commit trong repository Back End của SignLearn.
+    Lịch sử commit code Back End của Mobile App.
   ],
 )
 #figure(
   image("images/add.png"),
   caption: [
-    Lịch sử thêm dòng code trong repository Back End của SignLearn.
+    Lịch sử thêm code Back End của Mobile App.
   ],
 )
 #figure(
   image("images/delete.png"),
   caption: [
-    Lịch sử xoá dòng trong repository Back End của SignLearn.
+    Lịch sử xoá code Back End của Mobile App.
   ],
 )

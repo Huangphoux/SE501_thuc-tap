@@ -70,7 +70,7 @@ Back End Developer Intern",
 
   [Mobile App], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
 
-  [Web Admin], [Quản lí từ vựng, lớp học, bài học của SignEdu và SignLearn.], [Web],
+  [Web Admin], [Quản lí từ vựng, lớp học, bài học của hệ thống học tập.], [Web],
 )
 
 - Vai trò: viết API bằng GraphQL cho ứng dụng di động và trang admin.
@@ -108,7 +108,7 @@ Back End Developer Intern",
 #figure(
   image("/bao_cao/200_noi-dung/images/commit.png"),
   caption: [
-    Lịch sử commit trong repository Back End của SignLearn.
+    Lịch sử commit code Back End của Mobile App.
   ],
 )
 
@@ -117,7 +117,7 @@ Back End Developer Intern",
 #figure(
   image("/bao_cao/200_noi-dung/images/add.png"),
   caption: [
-    Lịch sử thêm dòng code trong repository Back End của SignLearn.
+    Lịch sử thêm code Back End của Mobile App.
   ],
 )
 #hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (5/5)])
@@ -125,7 +125,7 @@ Back End Developer Intern",
 #figure(
   image("/bao_cao/200_noi-dung/images/delete.png"),
   caption: [
-    Lịch sử xoá dòng trong repository Back End của SignLearn.
+    Lịch sử xoá code Back End của Mobile App.
   ],
 )
 
