@@ -8,23 +8,23 @@
 #show: slides.with(
   title: "BÁO CÁO THỰC TẬP DOANH NGHIỆP",
   subtitle: "TMA Solutions
-Back End Developer",
+Back End Developer Intern",
   // date: datetime.today().display(),
-  authors: "Intern: Trương Hoàng Phúc",
+  authors: "Trương Hoàng Phúc 23521224",
   ratio: 4 / 3,
   layout: "small",
   title-color: blue,
   toc: true,
   theme: "full",
   count: "number",
-  institute: "Mentor: Nguyễn Đông Triều",
+  // institute: "Mentor: Nguyễn Đông Triều",
 )
 
 // - Tập trung vào các nội dung trọng tâm
 // - Dự định tương lai
 
 = Thông tin thực tập
-#hide(heading(level: 2, outlined: false)[Thông tin thực tập])
+#hide(heading(level: 2, outlined: false)[\1. Thông tin thực tập])
 
 #let start_date = datetime(year: 2026, month: 9, day: 7)
 #let end_date = datetime(year: 2026, month: 12, day: 11)
@@ -40,7 +40,7 @@ Back End Developer",
 - Vị trí thực tập: Back End Developer
 
 = Đào tạo kĩ năng
-#hide(heading(level: 2, outlined: false)[Đào tạo kĩ năng])
+#hide(heading(level: 2, outlined: false)[\2. Đào tạo kĩ năng])
 
 - Công ty tổ chức các buổi đào tạo kĩ năng trực tuyến qua Teams.
 
@@ -54,7 +54,7 @@ Back End Developer",
   - Qui trình phát triển phần mềm tại TMA
 
 = Dự án thực tế
-#hide(heading(level: 2, outlined: false)[Dự án thực tế])
+#hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (1/5)])
 
 // - Thông tin sơ bộ về dự án (quy mô, mục tiêu dự án, ...)
 // - Vai trò và những đóng góp trong dự án.
@@ -63,25 +63,27 @@ Back End Developer",
 #table(
   columns: (auto, auto, auto),
   align: horizon,
-  table.header([*Dự án*], [*Tóm tắt*], [*Nền tảng*]),
-  [SignTalk], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
+  table.header([*Tính năng*], [*Tóm tắt*], [*Nền tảng*]),
+  [Giao tiếp], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
 
-  [SignEdu], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
+  [Học tập], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
 
-  [SignLearn], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
+  [Mobile App], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Mobile],
 
   [Web Admin], [Quản lí từ vựng, lớp học, bài học của SignEdu và SignLearn.], [Web],
 )
 
-- Vai trò: viết API bằng GraphQL cho SignLearn và trang admin
-#pagebreak()
+- Vai trò: viết API bằng GraphQL cho ứng dụng di động và trang admin.
+
+#hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (2/5)])
+
 #table(
   columns: (auto, 1fr),
   align: horizon,
-  table.header([*Dự án*], [*Đóng góp*]),
-  [SignEdu], [Thêm dữ liệu tin tức thật],
+  table.header([*Tính năng*], [*Đóng góp*]),
+  [E-Learning], [Thêm dữ liệu tin tức thật],
 
-  [SignLearn],
+  [Mobile App],
   [
     - Truy vấn dữ liệu từ vựng
     - API CRUD thông tin cá nhân của người dùng
@@ -98,6 +100,9 @@ Back End Developer",
     - Lấy danh sách bài tập và bài kiểm tra
   ],
 )
+
+#hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (3/5)])
+
 - Kết quả: hoàn thành được 16 ticket, 8 ticket sửa API có sẵn, 8 ticket tạo API mới.
 - Hình ảnh minh chứng:
 #figure(
@@ -106,12 +111,17 @@ Back End Developer",
     Lịch sử commit trong repository Back End của SignLearn.
   ],
 )
+
+#hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (4/5)])
+
 #figure(
   image("/bao_cao/200_noi-dung/images/add.png"),
   caption: [
     Lịch sử thêm dòng code trong repository Back End của SignLearn.
   ],
 )
+#hide(heading(level: 2, outlined: false)[\3. Dự án thực tế (5/5)])
+
 #figure(
   image("/bao_cao/200_noi-dung/images/delete.png"),
   caption: [
@@ -121,21 +131,34 @@ Back End Developer",
 
 
 = Kết quả thực tập
-#hide(heading(level: 2, outlined: false)[Kết quả thực tập])
+#hide(heading(level: 2, outlined: false)[\4. Kết quả thực tập (1/2)])
 
 - Không thể tham gia các buổi đào tạo kĩ năng, do trùng với lịch học trên trường.
 
-- Dự án thực tế: vẫn còn đang thực hiện
+- Dự án thực tế: vẫn còn đang được thực hiện.
 // - Đánh giá từ cấp trên và đồng nghiệp:
 //   - Cấp trên: TBD
 //   - Đồng nghiệp: TBD
-- Những kiến thức mới đã học được: GraphQL, SQLAlchemy, Clean Architecture
+- Những kiến thức mới đã học được:
+#table(
+  columns: (1fr, 1fr),
+  align: horizon,
+  table.header([*Công nghệ*], [*Lĩnh vực*]),
+  [GraphQL], [API],
+  [SQLAlchemy], [ORM],
+  [Clean Architecture], [Thiết kế kiến trúc],
+  [Alembic], [Database migration],
+)
+
+
 #pagebreak()
-- Thuận lợi: không cần setup CSDL ở localhost, sử dụng chung 1 CSDL của cả team
+#hide(heading(level: 2, outlined: false)[\4. Kết quả thực tập (2/2)])
+
+- Thuận lợi: không cần setup CSDL ở máy riêng, sử dụng chung một CSDL của cả team
 
 - Khó khăn:
   - Không thể làm API song song với Front End
-  
+
   - Máy chủ nội bộ của team thỉnh thoảng bị sập, ảnh hưởng tiến độ làm việc của cả Front End và Back End
   - Coding Style của Back End chưa được thống nhất
 
@@ -187,7 +210,7 @@ Back End Developer",
 //   - Giao tiếp: email, thông tin ticket, và các merge request đều phải viết bằng tiếng Anh.
 
 = Kinh nghiệm thu được
-#hide(heading(level: 2, outlined: false)[Kinh nghiệm thu được])
+#hide(heading(level: 2, outlined: false)[\5. Kinh nghiệm thu được])
 
 - Kiến trúc Single-Page Application
 
@@ -203,10 +226,17 @@ Back End Developer",
   - Giao tiếp với cấp trên
 
 = Định hướng tương lai
-#hide(heading(level: 2, outlined: false)[Định hướng tương lai])
+#hide(heading(level: 2, outlined: false)[\6. Định hướng tương lai])
 
-- Sẽ tiếp tục làm việc trong ngành CNPM.
-  - Các hướng khác: Business Analyst, IT Comtor, Kĩ sư cầu nối
+- Sẽ tiếp tục làm việc trong ngành CNPM, có thể cân nhắc các định hướng khác.
+  #table(
+    columns: (auto, 1fr),
+    align: horizon,
+    table.header([*Định hướng*], [*Nội dung công việc*]),
+    [Business Analyst], [Phân tích nghiệp vụ],
+    [IT Comtor], [Business Analyst biết tiếng Nhật],
+    [Kĩ sư cầu nối], [Kĩ sư phần mềm biết tiếng Nhật],
+  )
 
 - Sẽ tìm công ty khác, vì hành trình đi và về quá xa: 1 tiếng
 
@@ -215,9 +245,15 @@ Back End Developer",
 #show title: set align(center)
 #show title: set align(horizon)
 
-#set page(header: [], footer: [])
+#set page(header: [], footer: [], fill: blue)
 
-
-#title[
-  Cảm ơn quý thầy cô đã lắng nghe!
+#align(center + horizon)[
+  #text(2.4em, weight: "bold", fill: white)[Cảm ơn các thầy cô \
+    đã lắng nghe!]
+  #v(0.4cm)
+  #line(length: 4cm, stroke: 1.5pt + white)
+  #v(0.4cm)
+  #text(1.1em, weight: "semibold", fill: white)[Trương Hoàng Phúc 23521224]
+  #v(0.2cm)
+  #text(0.85em, fill: white)[TMA Solutions · Back End Developer Intern]
 ]
