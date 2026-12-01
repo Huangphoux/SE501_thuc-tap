@@ -2,7 +2,7 @@
 - Tên thương mại: TMA Technology Group
 - Logo:
 #figure(
-  image("../images/TMA-Solutions-Logo.png", width: 75%),
+  image("logo.png", width: 75%),
   caption: [Logo của TMA Solutions],
 )
 - Địa chỉ:
