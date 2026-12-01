@@ -63,7 +63,7 @@ Back End Developer Intern",
 #table(
   columns: (auto, auto, auto),
   align: horizon,
-  table.header([*Tính năng*], [*Tóm tắt*], [*Nền tảng*]),
+  table.header([*Hệ thống*], [*Tóm tắt*], [*Nền tảng*]),
   [Giao tiếp], [Nhắn tin, gọi video, dịch thuật ngôn ngữ kí hiệu thời gian thực.], [Web],
 
   [Học tập], [Học ngôn ngữ kí hiệu cho người dùng cá nhân và lớp học.], [Web],
@@ -80,7 +80,7 @@ Back End Developer Intern",
 #table(
   columns: (auto, 1fr),
   align: horizon,
-  table.header([*Tính năng*], [*Đóng góp*]),
+  table.header([*Hệ thống*], [*Đóng góp*]),
   [E-Learning], [Thêm dữ liệu tin tức thật],
 
   [Mobile App],

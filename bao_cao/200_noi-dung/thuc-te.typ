@@ -17,7 +17,7 @@ Dự án của team xoay quanh việc xây dựng các hệ thống dịch thu�
   table(
     columns: (auto, auto, auto),
     align: left,
-    table.header([*Tính năng*], [*Tóm tắt*], [*Nền tảng*]),
+    table.header([*Hệ thống*], [*Tóm tắt*], [*Nền tảng*]),
     [Giao tiếp], [Nhắn tin, gọi video, dịch ngôn ngữ kí hiệu.], [Web],
 
     [Học tập], [Học ngôn ngữ kí hiệu.], [Web],
